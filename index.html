@@ -2,104 +2,86 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Student Registration Form</title>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apache HTTP Server Features</title>
     <style>
         body {
             font-family: Arial, sans-serif;
-            background: linear-gradient(135deg, #74ebd5, #9face6);
-            height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
+            line-height: 1.6;
+            margin: 20px;
+            background-color: #f4f4f4;
         }
-
-        .container {
-            background: #ffffff;
-            padding: 25px 30px;
-            border-radius: 10px;
-            width: 350px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        h1, h2 {
+            color: #d6336c;
         }
-
-        .container h2 {
-            text-align: center;
-            margin-bottom: 20px;
-            color: #333;
+        ul {
+            list-style-type: square;
         }
-
-        label {
-            font-weight: bold;
-            display: block;
-            margin-top: 10px;
+        .feature {
+            background-color: #fff;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 10px 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
         }
-
-        input, select {
-            width: 100%;
-            padding: 8px;
-            margin-top: 5px;
-            border-radius: 5px;
-            border: 1px solid #ccc;
-        }
-
-        input:focus, select:focus {
-            outline: none;
-            border-color: #6c63ff;
-        }
-
-        .btn {
-            margin-top: 20px;
-            width: 100%;
-            padding: 10px;
-            background: #6c63ff;
-            color: white;
-            font-size: 16px;
-            border: none;
-            border-radius: 5px;
-            cursor: pointer;
-        }
-
-        .btn:hover {
-            background: #5548d9;
-        }
-
     </style>
 </head>
 <body>
+    <h1>Apache HTTP Server Features</h1>
+    <p>The Apache HTTP Server is one of the most popular and widely used web servers. Here are some of its key features:</p>
 
-<div class="container">
-    <h2>Student Registration</h2>
+    <div class="feature">
+        <h2>1. Open Source</h2>
+        <p>Apache is freely available under the Apache License, allowing users to download, modify, and distribute it without cost.</p>
+    </div>
 
-    <form>
-        <label>Enter your last  Name</label>
-        <input type="text" placeholder="Whats Your  First Name " required>
+    <div class="feature">
+        <h2>2. Cross-Platform Support</h2>
+        <p>Runs on various operating systems including Linux, Windows, macOS, and Unix-based systems.</p>
+    </div>
 
-        <label>Email</label>
-        <input type="email" placeholder="Enter Gmail" required>
+    <div class="feature">
+        <h2>3. Modular Architecture</h2>
+        <p>Apache supports a modular design allowing features to be added via modules such as authentication, SSL, URL rewriting, caching, and more.</p>
+    </div>
 
-        <label>Mobile Number</label>
-        <input type="tel" placeholder="Enter your number" required>
+    <div class="feature">
+        <h2>4. Virtual Hosting</h2>
+        <p>Allows hosting multiple websites on a single server using IP-based or name-based virtual hosts.</p>
+    </div>
 
-        <label>Gender</label>
-        <select>
-            <option>Select</option>
-            <option>Male</option>
-            <option>Female</option>
-            <option>Other</option>
-        </select>
+    <div class="feature">
+        <h2>5. Security Features</h2>
+        <ul>
+            <li>Supports SSL/TLS encryption for secure connections</li>
+            <li>Access control using authentication and authorization modules</li>
+            <li>Protection against common web attacks with proper configuration</li>
+        </ul>
+    </div>
 
-        <label>Course</label>
-        <select>
-            <option>Select Course</option>
-            <option>AWS</option>
-            <option>DevOps</option>
-            <option>Linux</option>
-            <option>Python</option>
-        </select>
+    <div class="feature">
+        <h2>6. URL Rewriting</h2>
+        <p>Apache supports URL rewriting using the <code>mod_rewrite</code> module, allowing clean URLs and SEO-friendly links.</p>
+    </div>
 
-        <button class="btn">Register</button>
-    </form>
-</div>
+    <div class="feature">
+        <h2>7. Logging and Monitoring</h2>
+        <p>Detailed access and error logging, which can be customized for monitoring server activity and troubleshooting issues.</p>
+    </div>
 
+    <div class="feature">
+        <h2>8. Performance and Scalability</h2>
+        <p>Supports multi-processing modules (MPMs) for handling multiple concurrent connections efficiently.</p>
+    </div>
+
+    <div class="feature">
+        <h2>9. URL Redirection</h2>
+        <p>Supports redirecting requests from one URL to another, useful for site maintenance or migration.</p>
+    </div>
+
+    <div class="feature">
+        <h2>10. Custom Error Pages</h2>
+        <p>Allows configuration of custom error pages for 404, 500, and other HTTP errors to enhance user experience.</p>
+    </div>
 </body>
 </html>
