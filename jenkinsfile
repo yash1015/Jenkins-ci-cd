@@ -1,1 +1,48 @@
+pipeline {
+    agent any
+
+    triggers {
+        // Polls GitHub every minute for changes
+        pollSCM('* * * * *')
+    }
+
+    stages {
+        stage('Checkout') {
+            steps {
+                // Pull code from GitHub
+                git url: 'https://github.com/yash1015/Jenkins-ci-cd.git', branch: 'main'
+            }
+        }
+
+        stage('Build') {
+            steps {
+                echo "Files in the repo:"
+                sh 'ls -l'
+            }
+        }
+
+        stage('Preview') {
+            steps {
+                echo "Preview content"
+                sh 'cat index.html'
+            }
+        }
+
+        stage('Archive') {
+            steps {
+                // Save the repository files as build artifacts
+                archiveArtifacts artifacts: '**/*', fingerprint: true
+            }
+        }
+    }
+
+    post {
+        success {
+            echo 'Pipeline completed successfully!'
+        }
+        failure {
+            echo 'Pipeline failed!'
+        }
+    }
+}
 
